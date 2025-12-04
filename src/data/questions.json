@@ -1,0 +1,162 @@
+[
+  {
+    "id": "q1",
+    "type": "multiple",
+    "text": "¿Cuál de estos números es múltiplo de 2?",
+    "options": ["3", "5", "8", "9"],
+    "correctAnswer": "8",
+    "explanation": "Los múltiplos de 2 terminan en 0, 2, 4, 6 u 8."
+  },
+  {
+    "id": "q2",
+    "type": "divisor",
+    "text": "¿Cuál es un divisor de 10?",
+    "options": ["3", "4", "5", "6"],
+    "correctAnswer": "5",
+    "explanation": "10 dividido por 5 es 2, una división exacta."
+  },
+  {
+    "id": "q3",
+    "type": "divisibility_2",
+    "text": "El número 24 es divisible por 2 porque...",
+    "options": ["Termina en cifra par", "La suma de sus cifras es par", "Termina en 5", "Es mayor que 20"],
+    "correctAnswer": "Termina en cifra par",
+    "explanation": "El criterio del 2 dice que el número debe terminar en 0, 2, 4, 6 u 8."
+  },
+  {
+    "id": "q4",
+    "type": "divisibility_3",
+    "text": "¿Es 123 divisible por 3?",
+    "options": ["Sí, porque 1+2+3=6 y 6 es múltiplo de 3", "No", "Sí, porque termina en 3", "Solo si es impar"],
+    "correctAnswer": "Sí, porque 1+2+3=6 y 6 es múltiplo de 3",
+    "explanation": "El criterio del 3 dice que la suma de sus cifras debe ser múltiplo de 3."
+  },
+  {
+    "id": "q5",
+    "type": "divisibility_5",
+    "text": "¿Cuál de estos números es divisible por 5?",
+    "options": ["23", "45", "51", "12"],
+    "correctAnswer": "45",
+    "explanation": "El criterio del 5 dice que el número debe terminar en 0 o 5."
+  },
+  {
+    "id": "q6",
+    "type": "multiple",
+    "text": "Selecciona un múltiplo de 5",
+    "options": ["12", "25", "33", "41"],
+    "correctAnswer": "25",
+    "explanation": "25 termina en 5, por lo tanto es múltiplo de 5."
+  },
+  {
+    "id": "q7",
+    "type": "divisor",
+    "text": "Selecciona un divisor de 20",
+    "options": ["3", "6", "4", "7"],
+    "correctAnswer": "4",
+    "explanation": "20 dividido por 4 es 5 (exacto)."
+  },
+  {
+    "id": "q8",
+    "type": "divisibility_3",
+    "text": "¿El número 333 es divisible por 3?",
+    "options": ["Sí", "No"],
+    "correctAnswer": "Sí",
+    "explanation": "3+3+3=9, que es múltiplo de 3."
+  },
+  {
+    "id": "q9",
+    "type": "divisibility_2",
+    "text": "¿El número 101 es divisible por 2?",
+    "options": ["Sí", "No"],
+    "correctAnswer": "No",
+    "explanation": "No termina en cifra par."
+  },
+  {
+    "id": "q10",
+    "type": "divisibility_5",
+    "text": "¿El número 100 es divisible por 5?",
+    "options": ["Sí", "No"],
+    "correctAnswer": "Sí",
+    "explanation": "Termina en 0."
+  },
+  {
+    "id": "q11",
+    "type": "multiple",
+    "text": "¿Cuál NO es múltiplo de 2?",
+    "options": ["20", "14", "11", "2"],
+    "correctAnswer": "11",
+    "explanation": "11 es impar."
+  },
+  {
+    "id": "q12",
+    "type": "divisor",
+    "text": "¿Cuál NO es divisor de 12?",
+    "options": ["1", "2", "5", "6"],
+    "correctAnswer": "5",
+    "explanation": "12 no es divisible exactamente por 5."
+  },
+  {
+    "id": "q13",
+    "type": "divisibility_3",
+    "text": "Completa: Un número es divisible por 3 si...",
+    "options": ["Termina en 3", "La suma de sus cifras es múltiplo de 3", "Es impar", "Tiene 3 cifras"],
+    "correctAnswer": "La suma de sus cifras es múltiplo de 3",
+    "explanation": "Esa es la regla del 3."
+  },
+  {
+    "id": "q14",
+    "type": "divisibility_5",
+    "text": "Completa: Un número es divisible por 5 si...",
+    "options": ["Termina en 0 o 5", "La suma de sus cifras es 5", "Es impar", "Es mayor que 5"],
+    "correctAnswer": "Termina en 0 o 5",
+    "explanation": "Esa es la regla del 5."
+  },
+  {
+    "id": "q15",
+    "type": "multiple",
+    "text": "El 0 es múltiplo de...",
+    "options": ["Solo del 2", "Solo del 5", "Todos los números", "Ninguno"],
+    "correctAnswer": "Todos los números",
+    "explanation": "0 = n * 0 para cualquier entero n."
+  },
+  {
+    "id": "q16",
+    "type": "divisor",
+    "text": "El 1 es divisor de...",
+    "options": ["Solo pares", "Solo impares", "Todos los números", "Ninguno"],
+    "correctAnswer": "Todos los números",
+    "explanation": "Cualquier número es divisible por 1."
+  },
+  {
+    "id": "q17",
+    "type": "divisibility_2",
+    "text": "Selecciona el número par",
+    "options": ["13", "27", "42", "59"],
+    "correctAnswer": "42",
+    "explanation": "42 termina en 2, que es par."
+  },
+  {
+    "id": "q18",
+    "type": "divisibility_3",
+    "text": "¿Cuál de estos es divisible por 3?",
+    "options": ["10", "20", "30", "40"],
+    "correctAnswer": "30",
+    "explanation": "3+0=3, múltiplo de 3."
+  },
+  {
+    "id": "q19",
+    "type": "divisibility_5",
+    "text": "¿Cuál de estos NO es divisible por 5?",
+    "options": ["15", "20", "25", "32"],
+    "correctAnswer": "32",
+    "explanation": "32 no termina en 0 ni en 5."
+  },
+  {
+    "id": "q20",
+    "type": "multiple",
+    "text": "¿Qué número es múltiplo de 2 y 5 a la vez?",
+    "options": ["15", "25", "30", "35"],
+    "correctAnswer": "30",
+    "explanation": "30 termina en 0, así que es par (múltiplo de 2) y termina en 0 (múltiplo de 5)."
+  }
+]
